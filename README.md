@@ -1,5 +1,7 @@
 # Vidh Enterprises — B2B Wholesale & Industrial Supply Website
 
+**Live Website:** [https://vidhenterprises.vercel.app/](https://vidhenterprises.vercel.app/)
+
 A modern, responsive single-page website for **Vidh Enterprises** (Ahmedabad, Gujarat, India) — a GST-verified wholesaler, distributor, and retailer supplying industrial cotton wipers, bulk men's T-shirt lots, and workplace safety PPE across India.
 
 ---
@@ -7,6 +9,7 @@ A modern, responsive single-page website for **Vidh Enterprises** (Ahmedabad, Gu
 ## Business Details
 
 - **Company Name:** Vidh Enterprises
+- **Live URL:** [https://vidhenterprises.vercel.app/](https://vidhenterprises.vercel.app/)
 - **Leadership & Sales Desk:** P Harikishan (CEO) &bull; Krishna Sharma (Primary Contact)
 - **GSTIN:** `24GPGPP9725E1ZL`
 - **HSN Codes:** `5202`, `63109020`
