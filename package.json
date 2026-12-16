@@ -1,0 +1,12 @@
+{
+  "name": "vidh-enterprises-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vidh Enterprises B2B static website with Vercel serverless Nodemailer SMTP endpoint",
+  "engines": {
+    "node": ">=18.x"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  }
+}

@@ -1,0 +1,2236 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vidh Enterprises | Industrial Cotton Wipers, Bulk Apparel &amp; Safety PPE — Ahmedabad, India</title>
+  <meta name="description" content="Vidh Enterprises is a GST-verified wholesaler, distributor, and retailer in Ahmedabad, Gujarat supplying graded cotton wipers, hosiery wipers, bulk T-shirt lots, and industrial safety PPE across India." />
+  <meta name="theme-color" content="#0f172a" />
+
+  <!-- Google Fonts: Outfit (600, 700, 800) & Inter (400, 500, 600) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['Outfit', 'sans-serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              slate: '#0f172a',
+              navy: '#1e293b',
+              amber: '#f59e0b',
+              orange: '#ea580c',
+              emerald: '#059669',
+            }
+          },
+          boxShadow: {
+            'card': '0 4px 20px -2px rgba(15, 23, 42, 0.07), 0 2px 8px -2px rgba(15, 23, 42, 0.04)',
+            'card-hover': '0 20px 35px -8px rgba(15, 23, 42, 0.14), 0 8px 16px -6px rgba(15, 23, 42, 0.06)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- AOS (Animate On Scroll) CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+  <!-- Lucide Icons UMD -->
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+
+  <!-- EmailJS Browser SDK v4 -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <style>
+    @media (any-pointer: fine) {
+      body.custom-cursor-active,
+      body.custom-cursor-active a,
+      body.custom-cursor-active button,
+      body.custom-cursor-active input,
+      body.custom-cursor-active textarea,
+      body.custom-cursor-active select,
+      body.custom-cursor-active label,
+      body.custom-cursor-active [role="tab"] {
+        cursor: none !important;
+      }
+
+      body.custom-cursor-active iframe {
+        cursor: auto !important;
+      }
+    }
+
+    .custom-cursor-dot,
+    .custom-cursor-ring {
+      position: fixed;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+      z-index: 99999;
+      border-radius: 9999px;
+      transform: translate3d(-50%, -50%, 0);
+      opacity: 0;
+      will-change: left, top, width, height;
+      transition: opacity 0.15s ease, width 0.2s ease, height 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, transform 0.12s ease;
+    }
+
+    .custom-cursor-dot {
+      width: 9px;
+      height: 9px;
+      background-color: #f59e0b; /* Bright amber visible on both dark & white */
+      box-shadow: 0 0 0 1.5px rgba(15, 23, 42, 0.35);
+    }
+
+    .custom-cursor-ring {
+      width: 34px;
+      height: 34px;
+      border: 2px solid rgba(245, 158, 11, 0.75);
+    }
+
+    .custom-cursor-ring.is-hover {
+      width: 48px;
+      height: 48px;
+      border-color: #f59e0b;
+      background-color: rgba(245, 158, 11, 0.14);
+    }
+
+    .custom-cursor-dot.is-hover {
+      width: 6px;
+      height: 6px;
+    }
+
+    .custom-cursor-ring.is-active {
+      width: 28px;
+      height: 28px;
+      background-color: rgba(245, 158, 11, 0.22);
+    }
+
+    .custom-cursor-dot.is-active {
+      transform: translate3d(-50%, -50%, 0) scale(0.75);
+    }
+
+    @media (pointer: coarse), (prefers-reduced-motion: reduce) {
+      .custom-cursor-dot,
+      .custom-cursor-ring {
+        display: none !important;
+      }
+    }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      color: #0f172a;
+      background-color: #f8fafc;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Outfit', sans-serif;
+    }
+
+    /* Subtle animated gradient glow in Hero */
+    @keyframes heroGlowDrift {
+      0%, 100% {
+        transform: translate3d(0, 0, 0) scale(1);
+        opacity: 0.45;
+      }
+      50% {
+        transform: translate3d(3%, -3%, 0) scale(1.06);
+        opacity: 0.7;
+      }
+    }
+
+    .hero-glow {
+      animation: heroGlowDrift 14s ease-in-out infinite;
+    }
+
+    /* Subtle pulse for floating WhatsApp button */
+    @keyframes whatsappPulse {
+      0% {
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.55);
+      }
+      70% {
+        box-shadow: 0 0 0 15px rgba(16, 185, 129, 0);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+      }
+    }
+
+    .whatsapp-pulse {
+      animation: whatsappPulse 2.4s infinite;
+    }
+
+    /* Product card hover lift & image zoom */
+    .product-card {
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.25s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 35px -8px rgba(15, 23, 42, 0.14), 0 8px 16px -6px rgba(15, 23, 42, 0.06);
+    }
+
+    .product-card img {
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .product-card:hover img {
+      transform: scale(1.04);
+    }
+
+    @keyframes cardFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .card-filter-enter {
+      animation: cardFadeIn 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes popIn {
+      0% {
+        opacity: 0;
+        transform: scale(0.9);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    .animate-pop-in {
+      animation: popIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes toastSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .toast-enter {
+      animation: toastSlideUp 0.22s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Missing image fallback styling */
+    .img-fallback-bg {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #334155 100%);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto !important;
+      }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .hero-glow,
+      .whatsapp-pulse,
+      .card-filter-enter,
+      .animate-pop-in,
+      .toast-enter {
+        animation: none !important;
+      }
+      .product-card:hover,
+      .product-card:hover img {
+        transform: none !important;
+      }
+    }
+
+    /* Clean Print / PDF Catalog Layout */
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 14mm;
+      }
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+      .no-print,
+      header,
+      footer,
+      #top,
+      #about,
+      #contact,
+      #toast-container,
+      #custom-cursor-dot,
+      #custom-cursor-ring,
+      #product-grid,
+      #bulk-table-wrapper,
+      #empty-products-state {
+        display: none !important;
+      }
+      #products {
+        padding: 0 !important;
+        background: #ffffff !important;
+      }
+      #print-catalog-sheet {
+        display: block !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-500/20 selection:text-slate-900">
+
+  <!-- Top Compliance & Quick Contact Strip -->
+  <div class="no-print bg-slate-950 text-slate-300 text-xs border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+        <span class="inline-flex items-center gap-1.5 text-emerald-400 font-medium">
+          <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+          GSTIN: <strong class="text-white tracking-wide font-mono">24GPGPP9725E1ZL</strong>
+        </span>
+        <span class="hidden sm:inline text-slate-700">|</span>
+        <span class="inline-flex items-center gap-1.5">
+          HSN: <strong class="text-slate-100 font-mono">5202, 63109020</strong>
+        </span>
+        <span class="hidden md:inline text-slate-700">|</span>
+        <span class="hidden md:inline-flex items-center gap-1.5 text-slate-400">
+          Ahmedabad, Gujarat &bull; Pan-India B2B Supply
+        </span>
+      </div>
+      <div class="flex items-center gap-4">
+        <span class="hidden lg:inline-flex items-center gap-1.5 text-slate-400">
+          <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+          Mon–Sat, 10:00 AM – 6:00 PM
+        </span>
+        <a href="tel:+918047822032" class="inline-flex items-center gap-1.5 text-amber-400 hover:text-amber-300 font-semibold transition-colors">
+          <i data-lucide="phone" class="w-3.5 h-3.5"></i>
+          +91 80478 22032 (Ext. 4276)
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-18">
+        <!-- Brand Logo (Actual Client Logo) -->
+        <a href="#top" class="flex items-center gap-3 group focus:outline-none">
+          <div class="h-11 w-11 rounded-lg bg-white border border-slate-200 p-0.5 flex items-center justify-center overflow-hidden shrink-0 shadow-xs">
+            <img
+              src="./assets/logo.png"
+              alt="Vidh Enterprises Logo"
+              class="h-full w-full object-contain"
+              onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+            />
+            <span class="hidden font-heading font-extrabold text-sm tracking-tight text-slate-900">VE</span>
+          </div>
+          <div>
+            <div class="font-heading font-extrabold text-lg sm:text-xl tracking-tight text-slate-900 leading-none">
+              VIDH <span class="text-amber-600">ENTERPRISES</span>
+            </div>
+            <p class="text-[11px] font-medium text-slate-500 mt-0.5 tracking-wide uppercase">
+              Wholesaler &bull; Distributor &bull; Retailer
+            </p>
+          </div>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600" aria-label="Main Navigation">
+          <a href="#products" class="hover:text-slate-950 transition-colors">Catalog &amp; Rates</a>
+          <a href="#about" class="hover:text-slate-950 transition-colors">About &amp; Map</a>
+          <a href="#contact" class="hover:text-slate-950 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <button
+            type="button"
+            onclick="scrollToInquiry()"
+            class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-slate-100 hover:bg-slate-200/80 text-slate-800 text-xs sm:text-sm font-semibold transition-colors border border-slate-200"
+            aria-label="View selected products in inquiry form"
+          >
+            <i data-lucide="clipboard-list" class="w-4 h-4 text-amber-600"></i>
+            <span class="hidden sm:inline">Inquiry</span>
+            <span id="nav-inquiry-count" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-slate-900 text-white text-xs font-bold">0</span>
+          </button>
+
+          <a
+            href="#contact"
+            class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition-colors"
+          >
+            <span>Request Quote</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 text-amber-400"></i>
+          </a>
+
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            class="md:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100 transition-colors"
+            aria-label="Toggle Menu"
+            aria-expanded="false"
+          >
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Nav -->
+      <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-slate-100 space-y-1">
+        <a href="#products" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">Catalog &amp; Bulk Rates</a>
+        <a href="#about" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">About, GST &amp; Map</a>
+        <a href="#contact" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">Bulk Inquiry Form</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section (50/50 Split Layout) -->
+  <section id="top" class="relative overflow-hidden bg-white border-b border-slate-200">
+    <div class="absolute -top-28 -left-24 w-[420px] h-[420px] rounded-full bg-amber-400/10 blur-[100px] hero-glow pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+      <div class="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+        <!-- Left 50%: Headline, GSTIN Badge, and CTAs -->
+        <div class="space-y-6">
+          <div data-aos="fade-up" data-aos-delay="0" class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900 text-white text-xs font-semibold tracking-wide">
+            <span class="inline-flex items-center gap-1.5 text-emerald-400">
+              <i data-lucide="badge-check" class="w-3.5 h-3.5"></i>
+              GSTIN: 24GPGPP9725E1ZL
+            </span>
+            <span class="text-slate-600">&bull;</span>
+            <span class="text-amber-400">Ahmedabad, Gujarat</span>
+            <span class="text-slate-600">&bull;</span>
+            <span>All-India B2B Supply</span>
+          </div>
+
+          <h1 data-aos="fade-up" data-aos-delay="80" class="font-heading font-extrabold text-3xl sm:text-5xl lg:text-[3.25rem] leading-[1.08] tracking-tight text-slate-950">
+            Industrial Cotton Wipers, Bulk Apparel &amp; <span class="text-amber-600">Safety PPE Supply</span>
+          </h1>
+
+          <p data-aos="fade-up" data-aos-delay="160" class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
+            Direct wholesale, distribution, and retail supply from Nikol Gam Road, Ahmedabad. Graded 50 Kg bags, vacuum-packed cotton bales, men's T-shirt bulk lots, and workplace safety gear dispatched nationwide with GST billing.
+          </p>
+
+          <!-- CTAs -->
+          <div data-aos="fade-up" data-aos-delay="240" class="flex flex-wrap items-center gap-3.5 pt-1">
+            <a href="#products" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-sm sm:text-base shadow-sm transition-all">
+              <i data-lucide="boxes" class="w-4 h-4 text-amber-400"></i>
+              Explore Catalog &amp; Rates
+            </a>
+
+            <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold text-sm sm:text-base shadow-sm transition-all">
+              <i data-lucide="send" class="w-4 h-4"></i>
+              Request Bulk Quote
+            </a>
+
+            <a href="tel:+918047822032" class="inline-flex items-center gap-2 px-4 py-3.5 rounded-xl border border-slate-300 hover:border-slate-400 bg-white text-slate-800 font-semibold text-sm transition-colors">
+              <i data-lucide="phone-call" class="w-4 h-4 text-emerald-600"></i>
+              +91 80478 22032
+            </a>
+          </div>
+
+          <!-- Clean Typographic Key Specs Row (No icon-in-box cards) -->
+          <div data-aos="fade-up" data-aos-delay="320" class="pt-5 border-t border-slate-200 grid grid-cols-3 gap-4 sm:gap-6">
+            <div>
+              <div class="font-heading font-extrabold text-xl sm:text-2xl text-slate-900">
+                <span class="counter" data-target="12" data-decimals="0">12</span>+ SKUs
+              </div>
+              <div class="text-xs text-slate-500 mt-0.5">Wipers, Lots &amp; PPE</div>
+            </div>
+            <div>
+              <div class="font-heading font-extrabold text-xl sm:text-2xl text-slate-900">
+                ₹25–₹42/Kg
+              </div>
+              <div class="text-xs text-slate-500 mt-0.5">50 Kg Bags &amp; Bales</div>
+            </div>
+            <div>
+              <div class="font-heading font-extrabold text-xl sm:text-2xl text-slate-900">
+                <span class="counter" data-target="28" data-decimals="0">28</span>+ States
+              </div>
+              <div class="text-xs text-slate-500 mt-0.5">Pan-India Transport</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 50%: Sharp Framed Warehouse / Product Image -->
+        <div data-aos="fade-up" data-aos-delay="150">
+          <div class="relative rounded-2xl overflow-hidden border border-slate-200 shadow-2xl bg-slate-900">
+            <div class="aspect-[4/3] w-full overflow-hidden img-fallback-bg relative">
+              <img
+                src="./assets/images/hero-warehouse.jpg"
+                alt="Vidh Enterprises Ahmedabad Warehouse — 50 Kg Cotton Wiper Bales and Industrial Safety PPE Stock"
+                class="w-full h-full object-cover"
+                onerror="handleImageFallback(this, 'Ahmedabad Wholesale Warehouse', '50 Kg Cotton Wiper Bales & Industrial PPE Stock')"
+              />
+            </div>
+            <div class="bg-slate-950 text-white px-5 py-3.5 flex flex-wrap items-center justify-between gap-2 text-xs border-t border-slate-800">
+              <span class="font-medium text-slate-200">
+                Nikol Gam Road Dispatch Hub &bull; Ahmedabad, Gujarat
+              </span>
+              <span class="font-mono text-amber-400 font-semibold">
+                HSN: 5202 | 63109020
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo-Backed Product Catalog + Bulk Price Table -->
+  <section id="products" class="py-16 sm:py-22 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="no-print flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+        <div data-aos="fade-up">
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-700">
+            Wholesale &amp; Retail Product Lineup
+          </span>
+          <h2 class="font-heading font-extrabold text-2xl sm:text-4xl text-slate-950 mt-1.5 tracking-tight">
+            Graded Cotton Wipers, Bulk T-Shirts &amp; Safety PPE
+          </h2>
+          <p class="text-slate-600 mt-2 text-sm sm:text-base max-w-2xl">
+            Switch between photo cards and our B2B Bulk Price Table. Click <strong>"Add to Inquiry"</strong> on any SKU to attach it directly to your email or WhatsApp quote.
+          </p>
+        </div>
+
+        <!-- View Switcher + Download PDF + Selected Counter -->
+        <div data-aos="fade-up" data-aos-delay="80" class="flex flex-wrap items-center gap-2.5 sm:gap-3 shrink-0">
+          <!-- View Toggle -->
+          <div class="inline-flex rounded-xl bg-white p-1 border border-slate-200 shadow-xs" role="group" aria-label="Product View Mode">
+            <button
+              type="button"
+              id="view-cards-btn"
+              onclick="setProductView('cards')"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold bg-slate-900 text-white transition-colors"
+            >
+              <i data-lucide="layout-grid" class="w-3.5 h-3.5"></i>
+              Photo Cards
+            </button>
+            <button
+              type="button"
+              id="view-table-btn"
+              onclick="setProductView('table')"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition-colors"
+            >
+              <i data-lucide="table-2" class="w-3.5 h-3.5"></i>
+              Bulk Price Table
+            </button>
+          </div>
+
+          <button
+            type="button"
+            onclick="downloadCatalogPdf()"
+            class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-white hover:bg-slate-100 text-slate-900 border border-slate-300 text-xs font-bold shadow-xs transition-colors"
+          >
+            <i data-lucide="file-down" class="w-3.5 h-3.5 text-amber-600"></i>
+            Download Catalog (PDF)
+          </button>
+
+          <button
+            type="button"
+            onclick="scrollToInquiry()"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-bold shadow-xs transition-colors"
+          >
+            <span>Selected (<span id="catalog-selected-count">0</span>)</span>
+            <i data-lucide="arrow-down-right" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Filter Tabs & Live Search Toolbar -->
+      <div data-aos="fade-up" class="no-print bg-white rounded-xl border border-slate-200 p-3 sm:p-4 shadow-xs mb-8 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4">
+        <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Product Categories">
+          <button
+            type="button"
+            data-category="all"
+            class="category-tab active px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all bg-slate-900 text-white"
+            role="tab"
+            aria-selected="true"
+          >
+            All Products <span class="ml-1 opacity-75">(12)</span>
+          </button>
+          <button
+            type="button"
+            data-category="wipers"
+            class="category-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all bg-slate-100 text-slate-700 hover:bg-slate-200"
+            role="tab"
+            aria-selected="false"
+          >
+            Wipers &amp; Cotton <span class="ml-1 opacity-75">(6)</span>
+          </button>
+          <button
+            type="button"
+            data-category="safety"
+            class="category-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all bg-slate-100 text-slate-700 hover:bg-slate-200"
+            role="tab"
+            aria-selected="false"
+          >
+            Safety Gear <span class="ml-1 opacity-75">(6)</span>
+          </button>
+        </div>
+
+        <div class="relative w-full md:w-80">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+          <input
+            type="text"
+            id="product-search"
+            placeholder="Search hosiery, ₹35/Kg, gloves, PPE..."
+            class="w-full pl-10 pr-9 py-2 rounded-lg bg-slate-50 border border-slate-200 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500/40 focus:border-amber-500 transition-all"
+            aria-label="Search products"
+          />
+          <button
+            type="button"
+            id="clear-search-btn"
+            class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 p-1 text-slate-400 hover:text-slate-700"
+            aria-label="Clear search"
+          >
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Photo Card Grid View -->
+      <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Dynamically rendered -->
+      </div>
+
+      <!-- Toggleable Bulk Price Table View -->
+      <div id="bulk-table-wrapper" class="hidden bg-white rounded-2xl border border-slate-200 shadow-card overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-slate-900 text-white text-xs uppercase tracking-wider">
+                <th class="py-3.5 px-5 font-semibold">#</th>
+                <th class="py-3.5 px-5 font-semibold">Product Name</th>
+                <th class="py-3.5 px-5 font-semibold">Category</th>
+                <th class="py-3.5 px-5 font-semibold">Rate / Pricing</th>
+                <th class="py-3.5 px-5 font-semibold">Packing / Supply</th>
+                <th class="py-3.5 px-5 font-semibold">Grade / Specification</th>
+                <th class="py-3.5 px-5 font-semibold text-right">Inquiry</th>
+              </tr>
+            </thead>
+            <tbody id="bulk-table-body" class="divide-y divide-slate-200 text-sm text-slate-700">
+              <!-- Dynamically rendered -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Empty Search State -->
+      <div id="empty-products-state" class="hidden text-center py-14 px-4 bg-white rounded-2xl border border-dashed border-slate-300 mt-4">
+        <i data-lucide="search-x" class="w-10 h-10 text-slate-400 mx-auto mb-3"></i>
+        <h3 class="font-heading font-bold text-lg text-slate-900">No matching products found</h3>
+        <p class="text-sm text-slate-500 mt-1 max-w-md mx-auto">
+          Clear your search keyword or switch to "All Products" to view all 12 wholesale SKUs.
+        </p>
+        <button
+          type="button"
+          onclick="resetProductFilters()"
+          class="mt-4 inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-900 text-white text-sm font-semibold hover:bg-slate-800 transition-colors"
+        >
+          <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+          Reset Filters
+        </button>
+      </div>
+
+      <!-- Dedicated Print-Ready Catalog Rate Sheet (Shown only on Print / PDF Save) -->
+      <div id="print-catalog-sheet" class="hidden print:block bg-white text-slate-900">
+        <div class="border-b-2 border-slate-900 pb-4 mb-5 flex items-start justify-between gap-4">
+          <div>
+            <h1 class="font-heading font-extrabold text-2xl text-slate-950 tracking-tight">VIDH ENTERPRISES</h1>
+            <p class="text-xs font-semibold uppercase tracking-wider text-slate-600 mt-0.5">
+              Wholesaler &bull; Distributor &bull; Retailer &bull; Pan-India B2B Supply
+            </p>
+            <p class="text-xs text-slate-700 mt-1.5">
+              A/50/1, First Floor, Ratan Park, Ram Nagar Road, Nikol Gam Road, Ahmedabad, Gujarat, India
+            </p>
+          </div>
+          <div class="text-right text-xs space-y-0.5">
+            <div><strong>GSTIN:</strong> 24GPGPP9725E1ZL</div>
+            <div><strong>HSN Codes:</strong> 5202, 63109020</div>
+            <div><strong>Phone:</strong> +91 80478 22032 (Ext. 4276)</div>
+            <div><strong>Hours:</strong> Mon–Sat, 10:00 AM – 6:00 PM</div>
+          </div>
+        </div>
+        <h2 class="font-heading font-bold text-lg text-slate-900 mb-3">Wholesale &amp; Retail Product Rate Sheet</h2>
+        <table class="w-full text-left border-collapse border border-slate-300 text-xs">
+          <thead>
+            <tr class="bg-slate-100 text-slate-900">
+              <th class="border border-slate-300 py-2 px-3">#</th>
+              <th class="border border-slate-300 py-2 px-3">Product Name</th>
+              <th class="border border-slate-300 py-2 px-3">Category</th>
+              <th class="border border-slate-300 py-2 px-3">Rate / Pricing</th>
+              <th class="border border-slate-300 py-2 px-3">Packing / Supply</th>
+              <th class="border border-slate-300 py-2 px-3">Grade / Specification</th>
+            </tr>
+          </thead>
+          <tbody id="print-catalog-body"></tbody>
+        </table>
+        <div class="mt-4 pt-3 border-t border-slate-300 flex items-center justify-between text-[11px] text-slate-600">
+          <span>CEO: P Harikishan &bull; Contact: Krishna Sharma</span>
+          <span>Prices subject to bulk volume &amp; transport location. GST extra as applicable.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Trust Section (Clean 2-Column Layout with Google Map) -->
+  <section id="about" class="py-16 sm:py-22 bg-white border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        <!-- Left Column: Company Profile, Leadership, GSTIN/HSN, Social Links -->
+        <div class="lg:col-span-6 space-y-6" data-aos="fade-up">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">
+              Verified B2B Supplier &bull; Ahmedabad, Gujarat
+            </span>
+            <h2 class="font-heading font-extrabold text-2xl sm:text-4xl text-slate-950 mt-1.5 tracking-tight">
+              About Vidh Enterprises
+            </h2>
+          </div>
+
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Operating from Ratan Park, Nikol Gam Road in Ahmedabad, <strong>Vidh Enterprises</strong> serves factories, automotive service centers, printing units, fabrication shops, and industrial distributors across India with reliable cotton wipers, bulk garment lots, and workplace safety PPE.
+          </p>
+
+          <!-- Clean Specification Table / List (No icon-in-box cards) -->
+          <div class="rounded-xl border border-slate-200 divide-y divide-slate-200 bg-slate-50/70">
+            <div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+              <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Leadership</span>
+              <span class="text-sm font-semibold text-slate-900">P Harikishan (CEO) &bull; Krishna Sharma (Contact)</span>
+            </div>
+            <div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">GSTIN Number</span>
+              <div class="flex items-center gap-2">
+                <span class="font-mono text-sm font-bold text-slate-900">24GPGPP9725E1ZL</span>
+                <button
+                  type="button"
+                  onclick="copyText('24GPGPP9725E1ZL', 'GSTIN copied to clipboard')"
+                  class="text-xs font-semibold text-amber-700 hover:text-amber-800 underline"
+                >
+                  Copy
+                </button>
+              </div>
+            </div>
+            <div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+              <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">HSN Codes</span>
+              <span class="font-mono text-sm font-semibold text-slate-900">5202, 63109020</span>
+            </div>
+            <div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+              <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Business Hours</span>
+              <span class="text-sm font-medium text-slate-900">Mon–Sat, 10:00 AM – 6:00 PM <span class="text-rose-600">(Sunday Closed)</span></span>
+            </div>
+            <div class="p-4 flex flex-col gap-1">
+              <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Registered Address</span>
+              <span class="text-sm text-slate-800">
+                A/50/1, First Floor, Ratan Park, Ram Nagar Road, Nikol Gam Road, Ahmedabad, Gujarat, India
+              </span>
+            </div>
+          </div>
+
+          <!-- Official Social Links -->
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a
+              href="https://www.instagram.com/vidh.enterprises_21?utm_source=ig_web_button_share_sheet&jplx=ZDNlZDc0MzIxNw=="
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-semibold transition-colors"
+            >
+              <i data-lucide="instagram" class="w-4 h-4 text-pink-400"></i>
+              Instagram
+            </a>
+            <a
+              href="https://www.linkedin.com/in/vidh-enterprises-abb7b5374?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-slate-300 hover:border-slate-400 bg-white text-slate-800 text-xs sm:text-sm font-semibold transition-colors"
+            >
+              <i data-lucide="linkedin" class="w-4 h-4 text-sky-600"></i>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Embedded Google Map for Ratan Park, Ram Nagar Road, Nikol Gam Road, Ahmedabad -->
+        <div class="lg:col-span-6" data-aos="fade-up" data-aos-delay="120">
+          <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-card bg-white">
+            <div class="bg-slate-900 text-white px-5 py-3.5 flex items-center justify-between gap-3">
+              <div class="flex items-center gap-2 text-xs sm:text-sm font-semibold">
+                <i data-lucide="map-pin" class="w-4 h-4 text-amber-400 shrink-0"></i>
+                <span>Ratan Park, Nikol Gam Road, Ahmedabad</span>
+              </div>
+              <a
+                href="https://www.google.com/maps/dir/?api=1&destination=Ratan+Park,+Ram+Nagar+Road,+Nikol+Gam+Road,+Ahmedabad,+Gujarat"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-bold shrink-0 transition-colors"
+              >
+                <span>Get Directions</span>
+                <i data-lucide="navigation" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+            <iframe
+              title="Vidh Enterprises Office — Ratan Park, Ram Nagar Road, Nikol Gam Road, Ahmedabad, Gujarat"
+              src="https://maps.google.com/maps?q=Ratan%20Park%2C%20Ram%20Nagar%20Road%2C%20Nikol%20Gam%20Road%2C%20Ahmedabad%2C%20Gujarat&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              class="w-full h-[350px] sm:h-[390px] border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+            <div class="px-5 py-3.5 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2 text-xs">
+              <span class="text-slate-700 font-medium">
+                A/50/1, First Floor, Ratan Park, Ram Nagar Road, Nikol Gam Road, Ahmedabad, Gujarat, India
+              </span>
+              <a
+                href="https://www.google.com/maps/dir/?api=1&destination=Ratan+Park,+Ram+Nagar+Road,+Nikol+Gam+Road,+Ahmedabad,+Gujarat"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-semibold text-amber-700 hover:text-amber-800 inline-flex items-center gap-1 shrink-0"
+              >
+                Open in Google Maps
+                <i data-lucide="external-link" class="w-3 h-3"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Bulk Inquiry Section -->
+  <section id="contact" class="py-16 sm:py-22 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-10" data-aos="fade-up">
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-700">
+          Direct Sales Desk &bull; Email, Phone &amp; WhatsApp
+        </span>
+        <h2 class="font-heading font-extrabold text-2xl sm:text-4xl text-slate-950 mt-1.5 tracking-tight">
+          Request Wholesale Pricing or Dispatch Quote
+        </h2>
+        <p class="text-slate-600 mt-2 text-sm sm:text-base">
+          Submit your inquiry directly via email (with automatic confirmation to your inbox), send a pre-filled WhatsApp message, or call Krishna Sharma directly.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Left Direct Channels -->
+        <div class="lg:col-span-5 space-y-5" data-aos="fade-up">
+          <div class="rounded-2xl bg-slate-900 text-white p-6 shadow-xl space-y-5">
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-amber-400">Immediate Assistance</div>
+              <h3 class="font-heading font-bold text-xl mt-1">Krishna Sharma &bull; Sales Desk</h3>
+              <p class="text-xs text-slate-400 mt-1">Mon–Sat, 10:00 AM – 6:00 PM (Sunday Closed)</p>
+            </div>
+
+            <div class="rounded-xl bg-slate-800/80 border border-slate-700 p-4 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-xs text-slate-400">Office Phone</div>
+                <div class="font-heading font-bold text-lg text-white tracking-wide">+91 80478 22032</div>
+                <div class="text-xs text-amber-400 font-medium">Ext. 4276</div>
+              </div>
+              <button
+                type="button"
+                onclick="copyPhoneNumber()"
+                class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-slate-700 hover:bg-slate-600 text-xs font-semibold text-white transition-colors shrink-0"
+              >
+                <i data-lucide="copy" class="w-3.5 h-3.5 text-amber-400"></i>
+                Copy Number
+              </button>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <a
+                href="tel:+918047822032"
+                class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold text-sm transition-colors"
+              >
+                <i data-lucide="phone-call" class="w-4 h-4"></i>
+                Call Now
+              </a>
+              <button
+                type="button"
+                onclick="sendViaWhatsApp()"
+                class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm transition-colors"
+              >
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                WhatsApp
+              </button>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-white border border-slate-200 p-6 shadow-xs space-y-4 text-sm">
+            <div>
+              <div class="text-xs font-bold uppercase tracking-wider text-slate-500">Warehouse &amp; Billing Office</div>
+              <p class="text-slate-700 mt-1 leading-relaxed">
+                A/50/1, First Floor, Ratan Park, Ram Nagar Road, Nikol Gam Road, Ahmedabad, Gujarat, India
+              </p>
+            </div>
+            <div class="border-t border-slate-100 pt-4">
+              <div class="text-xs font-bold uppercase tracking-wider text-slate-500">Email Inquiries</div>
+              <p id="display-email-label" class="text-slate-900 font-medium mt-1 truncate"></p>
+              <p class="text-xs text-slate-500 mt-0.5">Automated SMTP delivery &amp; confirmation receipt.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Interactive Form -->
+        <div class="lg:col-span-7" data-aos="fade-up" data-aos-delay="100">
+          <div class="rounded-2xl bg-white border border-slate-200 p-6 sm:p-8 shadow-card">
+            <form id="inquiry-form" novalidate class="space-y-5">
+              <!-- Selected Product Chips -->
+              <div class="rounded-xl bg-slate-50 border border-slate-200 p-4">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+                  <label class="text-xs font-bold uppercase tracking-wider text-slate-700">
+                    Selected Products (<span id="form-selected-count">0</span>)
+                  </label>
+                  <div class="flex items-center gap-3">
+                    <a href="#products" class="text-xs font-semibold text-amber-700 hover:text-amber-800">+ Add from Catalog</a>
+                    <button
+                      type="button"
+                      id="clear-selected-btn"
+                      onclick="clearSelectedProducts()"
+                      class="hidden text-xs font-semibold text-rose-600 hover:text-rose-700"
+                    >
+                      Clear All
+                    </button>
+                  </div>
+                </div>
+                <div id="selected-product-chips" class="flex flex-wrap gap-2">
+                  <!-- Chips rendered dynamically -->
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="customer-name" class="block text-xs font-semibold text-slate-700 mb-1.5">
+                    Customer Name <span class="text-rose-500">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="customer-name"
+                    name="name"
+                    required
+                    placeholder="e.g. Rajesh Patel"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50/70 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-500/40 focus:border-amber-500 transition-all"
+                  />
+                </div>
+
+                <div>
+                  <label for="customer-email" class="block text-xs font-semibold text-slate-700 mb-1.5">
+                    Customer Email <span class="text-rose-500">*</span>
+                  </label>
+                  <input
+                    type="email"
+                    id="customer-email"
+                    name="email"
+                    required
+                    placeholder="e.g. procurement@company.in"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50/70 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-500/40 focus:border-amber-500 transition-all"
+                  />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="customer-phone" class="block text-xs font-semibold text-slate-700 mb-1.5">
+                    Mobile / WhatsApp Number <span class="text-rose-500">*</span>
+                  </label>
+                  <input
+                    type="tel"
+                    id="customer-phone"
+                    name="phone"
+                    required
+                    placeholder="e.g. +91 98765 43210"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50/70 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-500/40 focus:border-amber-500 transition-all"
+                  />
+                </div>
+
+                <div>
+                  <label for="customer-location" class="block text-xs font-semibold text-slate-700 mb-1.5">
+                    City &amp; State (India) <span class="text-rose-500">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="customer-location"
+                    name="location"
+                    required
+                    placeholder="e.g. Pune, Maharashtra"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50/70 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-500/40 focus:border-amber-500 transition-all"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label for="estimated-qty" class="block text-xs font-semibold text-slate-700 mb-1.5">
+                  Estimated Quantity
+                </label>
+                <input
+                  type="text"
+                  id="estimated-qty"
+                  name="quantity"
+                  placeholder="e.g. 500 Kg (10 Bags) or 200 PPE Kits"
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50/70 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-500/40 focus:border-amber-500 transition-all"
+                />
+              </div>
+
+              <div>
+                <label for="customer-message" class="block text-xs font-semibold text-slate-700 mb-1.5">
+                  Message / Grading &amp; Packing Notes
+                </label>
+                <textarea
+                  id="customer-message"
+                  name="message"
+                  rows="3"
+                  placeholder="Specify 50 Kg bag vs. vacuum bale, GST billing name, or transport preference..."
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50/70 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-500/40 focus:border-amber-500 transition-all resize-y"
+                ></textarea>
+              </div>
+
+              <!-- Action Buttons -->
+              <div class="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <button
+                  type="submit"
+                  id="submit-email-btn"
+                  class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-sm shadow-sm transition-all disabled:opacity-65 disabled:cursor-not-allowed"
+                >
+                  <i id="submit-email-icon" data-lucide="send" class="w-4 h-4 text-amber-400"></i>
+                  <svg id="submit-spinner" class="hidden w-4 h-4 animate-spin text-amber-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"></path>
+                  </svg>
+                  <span id="submit-email-text">Send Email Directly</span>
+                </button>
+
+                <button
+                  type="button"
+                  onclick="sendViaWhatsApp()"
+                  class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm shadow-sm transition-all"
+                >
+                  <i data-lucide="message-circle" class="w-4 h-4"></i>
+                  Send via WhatsApp
+                </button>
+
+                <button
+                  type="button"
+                  onclick="downloadQuoteTxt()"
+                  class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 font-semibold text-sm border border-amber-300 transition-colors"
+                >
+                  <i data-lucide="file-text" class="w-4 h-4 text-amber-700"></i>
+                  Download Quote (.txt)
+                </button>
+
+                <button
+                  type="button"
+                  onclick="copyFormattedInquiry()"
+                  class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-sm border border-slate-200 transition-colors"
+                >
+                  <i data-lucide="clipboard-copy" class="w-4 h-4 text-slate-600"></i>
+                  Copy Inquiry
+                </button>
+              </div>
+
+              <!-- Quick Email Fallbacks -->
+              <div class="pt-2 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
+                <span>Need an instant email draft?</span>
+                <div class="flex items-center gap-3">
+                  <button type="button" onclick="openGmailFallback()" class="font-semibold text-amber-700 hover:underline inline-flex items-center gap-1">
+                    <i data-lucide="external-link" class="w-3 h-3"></i>
+                    Gmail Web Compose
+                  </button>
+                  <span class="text-slate-300">|</span>
+                  <button type="button" onclick="openMailtoFallback()" class="font-semibold text-slate-700 hover:underline">
+                    Mail App (mailto:)
+                  </button>
+                </div>
+              </div>
+            </form>
+
+            <!-- Animated In-Page Success / Fallback State -->
+            <div id="form-success-state" class="hidden py-8 text-center animate-pop-in">
+              <div id="success-icon-wrap" class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto mb-4">
+                <i data-lucide="check-circle-2" class="w-9 h-9"></i>
+              </div>
+              <h3 id="success-title" class="font-heading font-extrabold text-2xl text-slate-900">Inquiry Sent Successfully!</h3>
+              <p id="success-desc" class="text-sm text-slate-600 mt-2 max-w-md mx-auto leading-relaxed"></p>
+
+              <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+                <button
+                  type="button"
+                  onclick="sendViaWhatsApp()"
+                  class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-xs sm:text-sm transition-colors"
+                >
+                  <i data-lucide="message-circle" class="w-4 h-4"></i>
+                  Send on WhatsApp
+                </button>
+                <button
+                  type="button"
+                  onclick="openGmailFallback()"
+                  class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold text-xs sm:text-sm transition-colors"
+                >
+                  <i data-lucide="mail" class="w-4 h-4"></i>
+                  Open Gmail Compose
+                </button>
+                <button
+                  type="button"
+                  onclick="openMailtoFallback()"
+                  class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-xs sm:text-sm border border-slate-200 transition-colors"
+                >
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                  Default Mail App
+                </button>
+              </div>
+
+              <button
+                type="button"
+                onclick="resetInquiryState()"
+                class="mt-6 inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500 hover:text-slate-900 underline"
+              >
+                <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+                Edit or Send Another Inquiry
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-400 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid md:grid-cols-12 gap-8 pb-10 border-b border-slate-800/80">
+        <div class="md:col-span-5 space-y-3.5">
+          <div class="flex items-center gap-3">
+            <div class="h-11 w-11 rounded-lg bg-white p-0.5 flex items-center justify-center overflow-hidden shrink-0">
+              <img
+                src="./assets/logo.png"
+                alt="Vidh Enterprises Logo"
+                class="h-full w-full object-contain"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <span class="hidden font-heading font-extrabold text-sm text-slate-900">VE</span>
+            </div>
+            <div>
+              <span class="font-heading font-extrabold text-xl text-white tracking-tight block leading-none">
+                VIDH <span class="text-amber-400">ENTERPRISES</span>
+              </span>
+              <span class="text-[11px] uppercase tracking-wider text-slate-400">Ahmedabad &bull; Pan-India Supply</span>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed max-w-sm">
+            GST-verified wholesaler, distributor, and retailer of industrial cotton wipers, hosiery rags, bulk men's T-shirt lots, and safety PPE equipment.
+          </p>
+          <div class="text-xs text-slate-300 font-mono">
+            GSTIN: <span class="text-amber-400">24GPGPP9725E1ZL</span> &bull; HSN: 5202, 63109020
+          </div>
+        </div>
+
+        <div class="md:col-span-3 space-y-2.5 text-sm">
+          <div class="font-heading font-bold text-white text-sm">Navigation</div>
+          <ul class="space-y-1.5 text-xs sm:text-sm">
+            <li><a href="#products" class="hover:text-amber-400 transition-colors">Catalog &amp; Bulk Price Table</a></li>
+            <li><a href="#about" class="hover:text-amber-400 transition-colors">About, GST &amp; Map</a></li>
+            <li><a href="#contact" class="hover:text-amber-400 transition-colors">Request Bulk Quote</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 space-y-2.5 text-xs sm:text-sm">
+          <div class="font-heading font-bold text-white text-sm">Head Office &amp; Contact</div>
+          <p class="leading-relaxed">
+            A/50/1, First Floor, Ratan Park, Ram Nagar Road, Nikol Gam Road, Ahmedabad, Gujarat, India
+          </p>
+          <p class="text-slate-300">
+            Phone: <a href="tel:+918047822032" class="text-amber-400 hover:underline">+91 80478 22032 (Ext. 4276)</a>
+          </p>
+          <p class="text-slate-400">Hours: Mon–Sat, 10:00 AM – 6:00 PM (Sunday Closed)</p>
+          <div class="flex items-center gap-3 pt-1">
+            <a
+              href="https://www.instagram.com/vidh.enterprises_21?utm_source=ig_web_button_share_sheet&jplx=ZDNlZDc0MzIxNw=="
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 text-slate-300 hover:text-pink-400 transition-colors"
+            >
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+              <span>Instagram</span>
+            </a>
+            <span class="text-slate-700">|</span>
+            <a
+              href="https://www.linkedin.com/in/vidh-enterprises-abb7b5374?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 text-slate-300 hover:text-sky-400 transition-colors"
+            >
+              <i data-lucide="linkedin" class="w-4 h-4"></i>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <p>&copy; <span id="footer-year"></span> Vidh Enterprises. All rights reserved.</p>
+        <p>CEO: P Harikishan &bull; Contact: Krishna Sharma</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Bottom-Right WhatsApp Quick-Contact Button -->
+  <button
+    type="button"
+    onclick="sendViaWhatsApp()"
+    class="no-print fixed bottom-5 right-5 z-50 group flex items-center gap-2.5 bg-emerald-600 hover:bg-emerald-500 text-white px-4 py-3.5 rounded-full shadow-xl whatsapp-pulse transition-all hover:scale-105 focus:outline-none focus:ring-4 focus:ring-emerald-500/40"
+    aria-label="Send inquiry via WhatsApp to Vidh Enterprises"
+  >
+    <i data-lucide="message-circle" class="w-6 h-6"></i>
+    <span class="hidden sm:inline font-heading font-semibold text-sm pr-1">WhatsApp Inquiry</span>
+  </button>
+
+  <!-- In-Page Toast Container -->
+  <div id="toast-container" class="fixed bottom-5 left-5 z-50 flex flex-col gap-2 max-w-sm pointer-events-none" aria-live="polite"></div>
+
+  <!-- Custom Desktop Cursor -->
+  <div id="custom-cursor-dot" class="custom-cursor-dot" aria-hidden="true"></div>
+  <div id="custom-cursor-ring" class="custom-cursor-ring" aria-hidden="true"></div>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <script>
+    /**
+     * =========================================================================
+     * EMAIL_CONFIG — EmailJS Direct Send & Customer Auto-Reply Configuration
+     * Works on Live Server, static hosting, and Vercel without a backend.
+     * =========================================================================
+     */
+    const EMAIL_CONFIG = {
+      publicKey: 'YOUR_EMAILJS_PUBLIC_KEY',
+      serviceId: 'YOUR_EMAILJS_SERVICE_ID',
+      ownerTemplateId: 'YOUR_OWNER_TEMPLATE_ID',
+      autoReplyTemplateId: 'YOUR_AUTOREPLY_TEMPLATE_ID'
+    };
+
+    /**
+     * =========================================================================
+     * CONTACT_CONFIG — Client Contact Details
+     * =========================================================================
+     */
+    const CONTACT_CONFIG = {
+      gmail: 'vidhenterprises21@gmail.com',
+      whatsappNumber: '918047822032',
+      displayPhone: '+91 80478 22032 (Ext. 4276)',
+      rawPhone: '+91 80478 22032'
+    };
+
+    /**
+     * =========================================================================
+     * PRODUCT CATALOG (12 SKUs with Photo Paths & Fallback Labels)
+     * =========================================================================
+     */
+    const PRODUCTS = [
+      {
+        id: 'hosiery-tshirt-wiper',
+        name: 'Hosiery T-Shirt Wiper',
+        category: 'wipers',
+        categoryLabel: 'Wipers & Cotton',
+        price: '₹35/Kg',
+        packing: '50 Kg Bag',
+        spec: 'Plain / Printed Mix',
+        image: './assets/images/wipers.jpg',
+        description: 'Soft, absorbent hosiery knit T-shirt wipers packed in 50 Kg woven bags for machinery, workshops, and daily shop-floor cleaning.'
+      },
+      {
+        id: 'export-color-tshirt-wiper',
+        name: 'Export Color T-Shirt Wiper',
+        category: 'wipers',
+        categoryLabel: 'Wipers & Cotton',
+        price: '₹42/Kg',
+        packing: '50 Kg Vacuum Pack Bale',
+        spec: 'Pure Cotton',
+        image: './assets/images/wipers.jpg',
+        description: 'Export-grade pure cotton color T-shirt wipers compressed in 50 Kg vacuum-packed bales for clean handling and low-lint wiping.'
+      },
+      {
+        id: 'polar-fleece-wiper',
+        name: 'Polar Fleece Wiper',
+        category: 'wipers',
+        categoryLabel: 'Wipers & Cotton',
+        price: '₹25/Kg',
+        packing: '50 Kg Bag / Bale',
+        spec: 'Industrial Oil & Grease Wiping',
+        image: './assets/images/fleece-wipers.jpg',
+        description: 'High-absorbency polar fleece wiping cloths engineered for heavy industrial oil, grease, and lubricant cleanup.'
+      },
+      {
+        id: 'sweatshirt-wiper',
+        name: 'Sweatshirt Wiper',
+        category: 'wipers',
+        categoryLabel: 'Wipers & Cotton',
+        price: '₹29/Kg',
+        packing: '50 Kg Bag / Bale',
+        spec: 'Thick Cotton Fleece',
+        image: './assets/images/fleece-wipers.jpg',
+        description: 'Heavyweight thick cotton fleece sweatshirt wipers built for fabrication units, foundries, and multi-pass industrial wiping.'
+      },
+      {
+        id: 'light-pure-cotton-wipers',
+        name: 'Light & Pure Cotton Wipers',
+        category: 'wipers',
+        categoryLabel: 'Wipers & Cotton',
+        price: 'Custom Quote',
+        packing: 'Custom Bulk Grading',
+        spec: 'Sorted Light / White Cotton',
+        image: './assets/images/wipers.jpg',
+        description: 'Graded light and pure cotton wipers tailored for printing presses, paint booths, and solvent-sensitive surface wiping.'
+      },
+      {
+        id: 'mens-tshirt-bulk-lot',
+        name: "Men's T-Shirt Bulk Lot",
+        category: 'wipers',
+        categoryLabel: 'Wipers & Cotton',
+        price: 'Lot Pricing',
+        packing: 'Wholesale & Retail',
+        spec: 'Assorted Sizes & Colors',
+        image: './assets/images/mens-tshirt-lot.jpg',
+        description: 'Assorted wholesale men’s cotton T-shirt bulk lots ready for garment traders, wholesale markets, and retail counters.'
+      },
+      {
+        id: 'fire-safety-cylinder',
+        name: 'Fire Safety Cylinder',
+        category: 'safety',
+        categoryLabel: 'Safety Gear',
+        price: 'Bulk / Unit Quote',
+        packing: 'Industrial Standard',
+        spec: 'Fire Extinguisher Systems',
+        image: './assets/images/safety-gear.jpg',
+        description: 'Industrial-grade fire safety cylinders suited for factories, warehouses, commercial complexes, and safety compliance.'
+      },
+      {
+        id: 'high-vis-safety-jacket',
+        name: 'High-Vis Safety Jacket',
+        category: 'safety',
+        categoryLabel: 'Safety Gear',
+        price: 'Bulk / Unit Quote',
+        packing: 'Wholesale Cartons',
+        spec: 'Reflective High-Visibility',
+        image: './assets/images/safety-gear.jpg',
+        description: 'Reflective high-visibility safety jackets built for road crews, construction sites, logistics yards, and night-shift teams.'
+      },
+      {
+        id: 'industrial-safety-gloves',
+        name: 'Industrial Safety Gloves',
+        category: 'safety',
+        categoryLabel: 'Safety Gear',
+        price: 'Bulk / Dozen Quote',
+        packing: 'Multi-Pair Cartons',
+        spec: 'Cut, Grip & Heat Protection',
+        image: './assets/images/safety-ppe.jpg',
+        description: 'Durable industrial safety gloves delivering reliable grip, abrasion resistance, and hand protection across shop floors.'
+      },
+      {
+        id: 'protective-safety-suits',
+        name: 'Protective Safety Suits',
+        category: 'safety',
+        categoryLabel: 'Safety Gear',
+        price: 'Bulk / Unit Quote',
+        packing: 'Individual / Case Pack',
+        spec: 'Full-Body Industrial Coveralls',
+        image: './assets/images/safety-ppe.jpg',
+        description: 'Full-body industrial protective coveralls designed to shield workers from dust, grime, paint mist, and industrial splashes.'
+      },
+      {
+        id: 'industrial-safety-shoes',
+        name: 'Industrial Safety Shoes',
+        category: 'safety',
+        categoryLabel: 'Safety Gear',
+        price: 'Bulk / Pair Quote',
+        packing: 'Size-Assorted Cases',
+        spec: 'Reinforced Toe & Anti-Slip',
+        image: './assets/images/safety-ppe.jpg',
+        description: 'Heavy-duty safety footwear engineered with reinforced toe caps and oil-resistant anti-slip soles for plant safety.'
+      },
+      {
+        id: 'custom-safety-ppe-kits',
+        name: 'Custom Safety Equipments / PPE Kits',
+        category: 'safety',
+        categoryLabel: 'Safety Gear',
+        price: 'Custom Kit Quote',
+        packing: 'Tailored B2B Bundles',
+        spec: 'Complete Site Compliance',
+        image: './assets/images/safety-gear.jpg',
+        description: 'Custom-bundled PPE kits combining high-vis jackets, gloves, coveralls, safety shoes, and fire gear to match your crew size.'
+      }
+    ];
+
+    // State
+    let activeCategory = 'all';
+    let activeView = 'cards'; // 'cards' | 'table'
+    let searchQuery = '';
+    const selectedProductIds = new Set();
+
+    // DOM References
+    const productGrid = document.getElementById('product-grid');
+    const bulkTableWrapper = document.getElementById('bulk-table-wrapper');
+    const bulkTableBody = document.getElementById('bulk-table-body');
+    const emptyProductsState = document.getElementById('empty-products-state');
+    const searchInput = document.getElementById('product-search');
+    const clearSearchBtn = document.getElementById('clear-search-btn');
+    const selectedChipsContainer = document.getElementById('selected-product-chips');
+    const clearSelectedBtn = document.getElementById('clear-selected-btn');
+
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('footer-year').textContent = new Date().getFullYear();
+      document.getElementById('display-email-label').textContent = CONTACT_CONFIG.gmail;
+
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      mobileBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.toggle('hidden');
+        mobileBtn.setAttribute('aria-expanded', String(!isHidden));
+      });
+      mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          mobileBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      document.querySelectorAll('.category-tab').forEach(tab => {
+        tab.addEventListener('click', () => setCategoryFilter(tab.dataset.category));
+      });
+
+      searchInput.addEventListener('input', (e) => {
+        searchQuery = e.target.value.trim().toLowerCase();
+        clearSearchBtn.classList.toggle('hidden', searchQuery.length === 0);
+        renderProducts(true);
+      });
+
+      clearSearchBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        searchQuery = '';
+        clearSearchBtn.classList.add('hidden');
+        renderProducts(true);
+        searchInput.focus();
+      });
+
+      document.getElementById('inquiry-form').addEventListener('submit', handleEmailSubmit);
+
+      if (window.emailjs && isEmailJsConfigured()) {
+        emailjs.init({ publicKey: EMAIL_CONFIG.publicKey });
+      }
+
+      renderProducts(false);
+      renderPrintCatalogSheet();
+      renderSelectedChips();
+
+      if (window.lucide) lucide.createIcons();
+
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (window.AOS) {
+        AOS.init({
+          duration: prefersReducedMotion ? 0 : 600,
+          once: true,
+          offset: 50,
+          disable: prefersReducedMotion
+        });
+      }
+
+      initCounters(prefersReducedMotion);
+      initCustomCursor(prefersReducedMotion);
+    });
+
+    /**
+     * Clean Fallback Styling if an image asset is missing
+     */
+    function handleImageFallback(imgEl, titleText, subText) {
+      const parent = imgEl.parentElement;
+      if (!parent || parent.dataset.fallbackApplied === 'true') return;
+      parent.dataset.fallbackApplied = 'true';
+      imgEl.style.display = 'none';
+
+      const fallback = document.createElement('div');
+      fallback.className = 'w-full h-full flex flex-col items-center justify-center p-5 text-center text-white img-fallback-bg';
+
+      const badge = document.createElement('span');
+      badge.className = 'text-[11px] font-bold uppercase tracking-widest text-amber-400 mb-1';
+      badge.textContent = 'Vidh Enterprises';
+
+      const heading = document.createElement('div');
+      heading.className = 'font-heading font-bold text-base sm:text-lg text-white leading-snug';
+      heading.textContent = titleText;
+
+      const sub = document.createElement('div');
+      sub.className = 'text-xs text-slate-300 mt-1';
+      sub.textContent = subText;
+
+      fallback.appendChild(badge);
+      fallback.appendChild(heading);
+      fallback.appendChild(sub);
+      parent.appendChild(fallback);
+    }
+
+    function setProductView(viewMode) {
+      activeView = viewMode;
+      const cardsBtn = document.getElementById('view-cards-btn');
+      const tableBtn = document.getElementById('view-table-btn');
+
+      if (viewMode === 'cards') {
+        cardsBtn.className = 'inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold bg-slate-900 text-white transition-colors';
+        tableBtn.className = 'inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition-colors';
+      } else {
+        tableBtn.className = 'inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold bg-slate-900 text-white transition-colors';
+        cardsBtn.className = 'inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition-colors';
+      }
+      renderProducts(true);
+    }
+
+    function setCategoryFilter(category) {
+      activeCategory = category;
+      document.querySelectorAll('.category-tab').forEach(tab => {
+        const isActive = tab.dataset.category === category;
+        tab.setAttribute('aria-selected', String(isActive));
+        tab.className = isActive
+          ? 'category-tab active px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all bg-slate-900 text-white'
+          : 'category-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all bg-slate-100 text-slate-700 hover:bg-slate-200';
+      });
+      renderProducts(true);
+    }
+
+    function resetProductFilters() {
+      searchInput.value = '';
+      searchQuery = '';
+      clearSearchBtn.classList.add('hidden');
+      setCategoryFilter('all');
+    }
+
+    function getFilteredProducts() {
+      return PRODUCTS.filter(p => {
+        const matchesCat = activeCategory === 'all' || p.category === activeCategory;
+        if (!matchesCat) return false;
+        if (!searchQuery) return true;
+        const haystack = `${p.name} ${p.categoryLabel} ${p.price} ${p.packing} ${p.spec} ${p.description}`.toLowerCase();
+        return haystack.includes(searchQuery);
+      });
+    }
+
+    function renderProducts(animateFilter = false) {
+      const filtered = getFilteredProducts();
+
+      if (filtered.length === 0) {
+        productGrid.innerHTML = '';
+        productGrid.classList.add('hidden');
+        bulkTableWrapper.classList.add('hidden');
+        emptyProductsState.classList.remove('hidden');
+        if (window.lucide) lucide.createIcons();
+        return;
+      }
+
+      emptyProductsState.classList.add('hidden');
+
+      if (activeView === 'table') {
+        productGrid.classList.add('hidden');
+        bulkTableWrapper.classList.remove('hidden');
+        renderBulkTable(filtered);
+      } else {
+        bulkTableWrapper.classList.add('hidden');
+        productGrid.classList.remove('hidden');
+        renderPhotoCards(filtered, animateFilter);
+      }
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function renderPhotoCards(items, animateFilter) {
+      productGrid.innerHTML = items.map((product, index) => {
+        const isSelected = selectedProductIds.has(product.id);
+        const isWiper = product.category === 'wipers';
+        const tagClass = isWiper
+          ? 'bg-amber-500 text-slate-950'
+          : 'bg-emerald-600 text-white';
+
+        const animAttr = animateFilter
+          ? `class="product-card card-filter-enter flex flex-col justify-between rounded-2xl bg-white border ${isSelected ? 'border-amber-500 ring-2 ring-amber-500/20' : 'border-slate-200'} overflow-hidden shadow-card"`
+          : `data-aos="fade-up" data-aos-delay="${(index % 3) * 70}" class="product-card flex flex-col justify-between rounded-2xl bg-white border ${isSelected ? 'border-amber-500 ring-2 ring-amber-500/20' : 'border-slate-200'} overflow-hidden shadow-card"`;
+
+        return `
+          <article ${animAttr} data-product-id="${product.id}">
+            <div>
+              <!-- Photo Header -->
+              <div class="relative aspect-[16/10] w-full overflow-hidden img-fallback-bg">
+                <img
+                  src="${product.image}"
+                  alt="${product.name} — Vidh Enterprises"
+                  loading="lazy"
+                  class="w-full h-full object-cover"
+                  onerror="handleImageFallback(this, '${product.name.replace(/'/g, "\\'")}', '${product.packing} • ${product.price}')"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/65 via-transparent to-transparent pointer-events-none"></div>
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md text-[11px] font-bold uppercase tracking-wide shadow-sm ${tagClass}">
+                  ${product.categoryLabel}
+                </span>
+                <span class="absolute bottom-3 right-3 px-3 py-1 rounded-lg bg-slate-950/90 text-amber-400 font-heading font-extrabold text-sm border border-slate-700/80 backdrop-blur-xs">
+                  ${product.price}
+                </span>
+              </div>
+
+              <!-- Card Body -->
+              <div class="p-5 sm:p-6">
+                <h3 class="font-heading font-bold text-lg text-slate-950 leading-snug">
+                  ${product.name}
+                </h3>
+                <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                  ${product.description}
+                </p>
+
+                <dl class="mt-4 pt-3.5 border-t border-slate-100 grid grid-cols-2 gap-2 text-xs">
+                  <div>
+                    <dt class="text-slate-400 font-medium">Packing</dt>
+                    <dd class="text-slate-800 font-semibold mt-0.5">${product.packing}</dd>
+                  </div>
+                  <div>
+                    <dt class="text-slate-400 font-medium">Grade / Spec</dt>
+                    <dd class="text-slate-800 font-semibold mt-0.5">${product.spec}</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+
+            <!-- Action Footer -->
+            <div class="px-5 sm:px-6 pb-5 sm:pb-6">
+              <button
+                type="button"
+                onclick="toggleProductInquiry('${product.id}')"
+                aria-pressed="${isSelected}"
+                class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold transition-all ${
+                  isSelected
+                    ? 'bg-emerald-600 hover:bg-emerald-700 text-white shadow-xs'
+                    : 'bg-slate-900 hover:bg-slate-800 text-white'
+                }"
+              >
+                <i data-lucide="${isSelected ? 'check-circle-2' : 'plus-circle'}" class="w-4 h-4 ${isSelected ? 'text-white' : 'text-amber-400'}"></i>
+                <span>${isSelected ? 'Added to Inquiry' : 'Add to Inquiry'}</span>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderBulkTable(items) {
+      bulkTableBody.innerHTML = items.map((product, idx) => {
+        const isSelected = selectedProductIds.has(product.id);
+        return `
+          <tr class="${isSelected ? 'bg-amber-50/70' : 'hover:bg-slate-50'} transition-colors">
+            <td class="py-3.5 px-5 font-mono text-xs text-slate-400">${String(idx + 1).padStart(2, '0')}</td>
+            <td class="py-3.5 px-5 font-heading font-bold text-slate-900">${product.name}</td>
+            <td class="py-3.5 px-5">
+              <span class="inline-flex px-2.5 py-0.5 rounded-md text-xs font-semibold ${
+                product.category === 'wipers'
+                  ? 'bg-amber-100 text-amber-900'
+                  : 'bg-emerald-100 text-emerald-900'
+              }">${product.categoryLabel}</span>
+            </td>
+            <td class="py-3.5 px-5 font-heading font-extrabold text-slate-900 whitespace-nowrap">${product.price}</td>
+            <td class="py-3.5 px-5 text-slate-600">${product.packing}</td>
+            <td class="py-3.5 px-5 text-slate-600">${product.spec}</td>
+            <td class="py-3.5 px-5 text-right whitespace-nowrap">
+              <button
+                type="button"
+                onclick="toggleProductInquiry('${product.id}')"
+                class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors ${
+                  isSelected
+                    ? 'bg-emerald-600 hover:bg-emerald-700 text-white'
+                    : 'bg-slate-900 hover:bg-slate-800 text-white'
+                }"
+              >
+                <i data-lucide="${isSelected ? 'check' : 'plus'}" class="w-3.5 h-3.5"></i>
+                ${isSelected ? 'Added' : 'Add'}
+              </button>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function toggleProductInquiry(productId) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (!product) return;
+
+      if (selectedProductIds.has(productId)) {
+        selectedProductIds.delete(productId);
+        showToast(`Removed "${product.name}" from inquiry`, 'info');
+      } else {
+        selectedProductIds.add(productId);
+        showToast(`Added "${product.name}" to inquiry`, 'success');
+      }
+
+      renderProducts(false);
+      renderSelectedChips();
+    }
+
+    function clearSelectedProducts() {
+      if (selectedProductIds.size === 0) return;
+      selectedProductIds.clear();
+      renderProducts(false);
+      renderSelectedChips();
+      showToast('Cleared selected products', 'info');
+    }
+
+    function renderSelectedChips() {
+      const count = selectedProductIds.size;
+      document.getElementById('nav-inquiry-count').textContent = count;
+      document.getElementById('catalog-selected-count').textContent = count;
+      document.getElementById('form-selected-count').textContent = count;
+      clearSelectedBtn.classList.toggle('hidden', count === 0);
+
+      if (count === 0) {
+        selectedChipsContainer.innerHTML = `
+          <span class="text-xs text-slate-500 italic">
+            No products selected yet — pick items from the catalog above or send a general inquiry.
+          </span>
+        `;
+        return;
+      }
+
+      const selectedItems = PRODUCTS.filter(p => selectedProductIds.has(p.id));
+      selectedChipsContainer.innerHTML = selectedItems.map(item => `
+        <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-amber-300 text-xs font-semibold text-slate-800 shadow-xs">
+          <span>${item.name}</span>
+          <span class="text-amber-700 font-normal">(${item.price})</span>
+          <button
+            type="button"
+            onclick="toggleProductInquiry('${item.id}')"
+            class="ml-0.5 p-0.5 rounded-full hover:bg-rose-100 text-slate-400 hover:text-rose-600 transition-colors"
+            aria-label="Remove ${item.name}"
+          >
+            <i data-lucide="x" class="w-3.5 h-3.5"></i>
+          </button>
+        </span>
+      `).join('');
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function scrollToInquiry() {
+      document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    /**
+     * =========================================================================
+     * FORM DATA, WHATSAPP DEFAULT TEMPLATE & /api/contact SMTP INTEGRATION
+     * =========================================================================
+     */
+    function getFormData() {
+      const name = document.getElementById('customer-name').value.trim();
+      const email = document.getElementById('customer-email').value.trim();
+      const phone = document.getElementById('customer-phone').value.trim();
+      const location = document.getElementById('customer-location').value.trim();
+      const quantity = document.getElementById('estimated-qty').value.trim();
+      const message = document.getElementById('customer-message').value.trim();
+      const selectedProducts = PRODUCTS
+        .filter(p => selectedProductIds.has(p.id))
+        .map(p => `${p.name} (${p.price} | ${p.spec})`);
+
+      return { name, email, phone, location, quantity, message, selectedProducts };
+    }
+
+    function validateInquiryForm() {
+      const data = getFormData();
+      if (!data.name) {
+        showToast('Please enter your Name.', 'error');
+        document.getElementById('customer-name').focus();
+        return null;
+      }
+      if (!data.email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) {
+        showToast('Please enter a valid Email address.', 'error');
+        document.getElementById('customer-email').focus();
+        return null;
+      }
+      if (!data.phone) {
+        showToast('Please enter your Mobile / WhatsApp number.', 'error');
+        document.getElementById('customer-phone').focus();
+        return null;
+      }
+      if (!data.location) {
+        showToast('Please enter your City & State.', 'error');
+        document.getElementById('customer-location').focus();
+        return null;
+      }
+      return data;
+    }
+
+    function buildFormattedEmailText(data) {
+      const productsBlock = data.selectedProducts.length > 0
+        ? data.selectedProducts.map((p, idx) => `  ${idx + 1}. ${p}`).join('\n')
+        : '  General Wholesale / Retail Inquiry';
+
+      return [
+        'Hello Vidh Enterprises Team,',
+        '',
+        'New Product / Bulk Quote Inquiry:',
+        `• Customer Name: ${data.name || 'Not provided'}`,
+        `• Email: ${data.email || 'Not provided'}`,
+        `• Mobile / WhatsApp: ${data.phone || 'Not provided'}`,
+        `• City & State: ${data.location || 'Not provided'}`,
+        `• Estimated Quantity: ${data.quantity || 'To be discussed'}`,
+        '',
+        'Selected Products:',
+        productsBlock,
+        '',
+        `Message: ${data.message || 'Please share best wholesale rates, GST billing & Pan-India dispatch details.'}`
+      ].join('\n');
+    }
+
+    function isEmailJsConfigured() {
+      return Boolean(
+        EMAIL_CONFIG.publicKey && !EMAIL_CONFIG.publicKey.startsWith('YOUR_') &&
+        EMAIL_CONFIG.serviceId && !EMAIL_CONFIG.serviceId.startsWith('YOUR_') &&
+        EMAIL_CONFIG.ownerTemplateId && !EMAIL_CONFIG.ownerTemplateId.startsWith('YOUR_') &&
+        EMAIL_CONFIG.autoReplyTemplateId && !EMAIL_CONFIG.autoReplyTemplateId.startsWith('YOUR_')
+      );
+    }
+
+    function renderPrintCatalogSheet() {
+      const tbody = document.getElementById('print-catalog-body');
+      if (!tbody) return;
+      tbody.innerHTML = PRODUCTS.map((product, idx) => `
+        <tr>
+          <td class="border border-slate-300 py-2 px-3 font-mono">${String(idx + 1).padStart(2, '0')}</td>
+          <td class="border border-slate-300 py-2 px-3 font-bold">${product.name}</td>
+          <td class="border border-slate-300 py-2 px-3">${product.categoryLabel}</td>
+          <td class="border border-slate-300 py-2 px-3 font-bold">${product.price}</td>
+          <td class="border border-slate-300 py-2 px-3">${product.packing}</td>
+          <td class="border border-slate-300 py-2 px-3">${product.spec}</td>
+        </tr>
+      `).join('');
+    }
+
+    function downloadCatalogPdf() {
+      renderPrintCatalogSheet();
+      showToast('Opening print dialog — choose "Save as PDF" to download.', 'info');
+      setTimeout(() => {
+        window.print();
+      }, 150);
+    }
+
+    function downloadQuoteTxt() {
+      const data = getFormData();
+      const selectedList = data.selectedProducts.length > 0
+        ? data.selectedProducts.map((p, idx) => `  ${idx + 1}. ${p}`).join('\n')
+        : '  General Wholesale / Retail Catalog Inquiry';
+
+      const content = [
+        '====================================================================',
+        'VIDH ENTERPRISES — BULK QUOTE & INQUIRY SUMMARY',
+        '====================================================================',
+        'Wholesaler | Distributor | Retailer (Pan-India Supply)',
+        'Leadership : P Harikishan (CEO) | Krishna Sharma (Sales Contact)',
+        'GSTIN      : 24GPGPP9725E1ZL',
+        'HSN Codes  : 5202, 63109020',
+        'Address    : A/50/1, First Floor, Ratan Park, Ram Nagar Road,',
+        '             Nikol Gam Road, Ahmedabad, Gujarat, India',
+        'Phone      : +91 80478 22032 (Ext. 4276)',
+        'Hours      : Mon-Sat, 10:00 AM - 6:00 PM (Sunday Closed)',
+        'Email      : ' + CONTACT_CONFIG.gmail,
+        'Generated  : ' + new Date().toLocaleString('en-IN'),
+        '--------------------------------------------------------------------',
+        'CUSTOMER DETAILS',
+        '--------------------------------------------------------------------',
+        'Customer Name      : ' + (data.name || 'Website Visitor'),
+        'Customer Email     : ' + (data.email || 'Not provided'),
+        'Mobile / WhatsApp  : ' + (data.phone || 'Not provided'),
+        'City & State       : ' + (data.location || 'Not provided'),
+        'Estimated Quantity : ' + (data.quantity || 'To be discussed'),
+        '',
+        'SELECTED PRODUCTS:',
+        selectedList,
+        '',
+        'MESSAGE / REQUIREMENTS:',
+        data.message || 'Please share latest wholesale rates and dispatch details.',
+        '===================================================================='
+      ].join('\n');
+
+      const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = `Vidh-Enterprises-Quote-${new Date().toISOString().slice(0, 10)}.txt`;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      showToast('Quote summary (.txt) downloaded!', 'success');
+    }
+
+    function buildWhatsAppMessage(data) {
+      const selectedNames = PRODUCTS
+        .filter(p => selectedProductIds.has(p.id))
+        .map(p => `${p.name} (${p.price})`);
+
+      const productsList = selectedNames.length > 0
+        ? selectedNames.join(', ')
+        : 'General Catalog Inquiry';
+
+      return [
+        '*New Bulk Inquiry - Vidh Enterprises*',
+        `• Name: ${data.name || 'Website Visitor'}`,
+        `• Mobile: ${data.phone || 'Not provided'}`,
+        `• City/State: ${data.location || 'Not provided'}`,
+        `• Quantity: ${data.quantity || 'To be discussed'}`,
+        `• Selected Products: ${productsList}`,
+        `• Details: ${data.message || 'Please share latest wholesale rates and dispatch details.'}`
+      ].join('\n');
+    }
+
+    function sendViaWhatsApp() {
+      const data = getFormData();
+      const text = buildWhatsAppMessage(data);
+      const url = `https://wa.me/${CONTACT_CONFIG.whatsappNumber}?text=${encodeURIComponent(text)}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+      showToast('Opening WhatsApp with your inquiry message...', 'success');
+    }
+
+    async function handleEmailSubmit(e) {
+      e.preventDefault();
+      const data = validateInquiryForm();
+      if (!data) return;
+
+      const submitBtn = document.getElementById('submit-email-btn');
+      const submitIcon = document.getElementById('submit-email-icon');
+      const submitSpinner = document.getElementById('submit-spinner');
+      const submitText = document.getElementById('submit-email-text');
+
+      if (!isEmailJsConfigured() || !window.emailjs) {
+        showFormResultState(
+          'EmailJS Keys Not Configured Yet — Use Gmail Fallback',
+          'Add your EmailJS publicKey, serviceId, ownerTemplateId, and autoReplyTemplateId in EMAIL_CONFIG at the top of the script. Meanwhile, click Open Gmail Compose or Send on WhatsApp below to send your pre-filled inquiry right now.',
+          false
+        );
+        showToast('Configure EMAIL_CONFIG or use Gmail / WhatsApp fallback.', 'info');
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitIcon.classList.add('hidden');
+      submitSpinner.classList.remove('hidden');
+      submitText.textContent = 'Sending Inquiry...';
+
+      const selectedProductsText = data.selectedProducts.length > 0
+        ? data.selectedProducts.join(', ')
+        : 'General Wholesale / Retail Inquiry';
+
+      const templateParams = {
+        customer_name: data.name,
+        customer_email: data.email,
+        customer_phone: data.phone,
+        customer_location: data.location,
+        estimated_quantity: data.quantity || 'To be discussed',
+        selected_products: selectedProductsText,
+        message: data.message || 'Please share latest wholesale rates and dispatch details.',
+        to_email: CONTACT_CONFIG.gmail,
+        to_name: data.name,
+        reply_to: data.email,
+        company_name: 'Vidh Enterprises',
+        company_phone: CONTACT_CONFIG.displayPhone,
+        company_gstin: '24GPGPP9725E1ZL'
+      };
+
+      try {
+        emailjs.init({ publicKey: EMAIL_CONFIG.publicKey });
+
+        await emailjs.send(
+          EMAIL_CONFIG.serviceId,
+          EMAIL_CONFIG.ownerTemplateId,
+          templateParams
+        );
+
+        await emailjs.send(
+          EMAIL_CONFIG.serviceId,
+          EMAIL_CONFIG.autoReplyTemplateId,
+          templateParams
+        );
+
+        showFormResultState(
+          'Inquiry & Confirmation Sent!',
+          `Thank you, ${data.name}. Your bulk inquiry has been sent to Vidh Enterprises, and an automatic confirmation email has been delivered to ${data.email}.`,
+          true
+        );
+        showToast('Email sent & auto-reply delivered to customer!', 'success');
+      } catch (err) {
+        console.error('EmailJS error:', err);
+        showFormResultState(
+          'Unable to Send via EmailJS — Use Quick Fallback',
+          'Could not complete EmailJS delivery right now. Your inquiry details are preserved—click Open Gmail Compose or Send on WhatsApp below.',
+          false
+        );
+        showToast('EmailJS delivery failed — use Gmail Compose or WhatsApp.', 'error');
+      } finally {
+        submitBtn.disabled = false;
+        submitSpinner.classList.add('hidden');
+        submitIcon.classList.remove('hidden');
+        submitText.textContent = 'Send Email Directly';
+      }
+    }
+
+    function showFormResultState(title, desc, isSuccess) {
+      document.getElementById('inquiry-form').classList.add('hidden');
+      const successBox = document.getElementById('form-success-state');
+      const iconWrap = document.getElementById('success-icon-wrap');
+
+      document.getElementById('success-title').textContent = title;
+      document.getElementById('success-desc').textContent = desc;
+
+      if (isSuccess) {
+        iconWrap.className = 'w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto mb-4';
+        iconWrap.innerHTML = '<i data-lucide="check-circle-2" class="w-9 h-9"></i>';
+      } else {
+        iconWrap.className = 'w-16 h-16 rounded-full bg-amber-100 text-amber-600 flex items-center justify-center mx-auto mb-4';
+        iconWrap.innerHTML = '<i data-lucide="mail-warning" class="w-9 h-9"></i>';
+      }
+
+      successBox.classList.remove('hidden');
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function resetInquiryState() {
+      document.getElementById('form-success-state').classList.add('hidden');
+      document.getElementById('inquiry-form').classList.remove('hidden');
+    }
+
+    function openGmailFallback() {
+      const data = getFormData();
+      const subject = `Wholesale Inquiry — ${data.name || 'Customer'} (${data.location || 'India'})`;
+      const body = buildFormattedEmailText(data);
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(CONTACT_CONFIG.gmail)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.open(gmailUrl, '_blank', 'noopener,noreferrer');
+    }
+
+    function openMailtoFallback() {
+      const data = getFormData();
+      const subject = `Wholesale Inquiry — ${data.name || 'Customer'} (${data.location || 'India'})`;
+      const body = buildFormattedEmailText(data);
+      window.location.href = `mailto:${CONTACT_CONFIG.gmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    }
+
+    function copyPhoneNumber() {
+      copyText(CONTACT_CONFIG.displayPhone, `Copied phone: ${CONTACT_CONFIG.displayPhone}`);
+    }
+
+    function copyFormattedInquiry() {
+      const data = getFormData();
+      const text = buildFormattedEmailText(data);
+      copyText(text, 'Formatted inquiry copied to clipboard!');
+    }
+
+    async function copyText(text, successMsg) {
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+        } else {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+        }
+        showToast(successMsg, 'success');
+      } catch {
+        showToast('Could not copy automatically. Please copy manually.', 'error');
+      }
+    }
+
+    /**
+     * =========================================================================
+     * IN-PAGE TOAST NOTIFICATIONS (No alert())
+     * =========================================================================
+     */
+    function showToast(message, type = 'info') {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+
+      const styleMap = {
+        success: 'bg-slate-900 text-white border-emerald-500/60',
+        error: 'bg-rose-950 text-white border-rose-500/60',
+        info: 'bg-slate-900 text-white border-amber-500/60'
+      };
+      const iconMap = {
+        success: '<i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i>',
+        error: '<i data-lucide="alert-circle" class="w-4 h-4 text-rose-400 shrink-0"></i>',
+        info: '<i data-lucide="info" class="w-4 h-4 text-amber-400 shrink-0"></i>'
+      };
+
+      toast.className = `toast-enter pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-xl border shadow-xl text-xs sm:text-sm font-medium ${styleMap[type] || styleMap.info}`;
+      toast.innerHTML = iconMap[type] || iconMap.info;
+      const msgSpan = document.createElement('span');
+      msgSpan.textContent = message;
+      toast.appendChild(msgSpan);
+
+      container.appendChild(toast);
+      if (window.lucide) lucide.createIcons();
+
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(8px)';
+        toast.style.transition = 'opacity 0.22s ease, transform 0.22s ease';
+        setTimeout(() => toast.remove(), 240);
+      }, 3200);
+    }
+
+    /**
+     * =========================================================================
+     * ANIMATED NUMBER COUNTERS (IntersectionObserver)
+     * =========================================================================
+     */
+    function initCounters(prefersReducedMotion) {
+      const counters = document.querySelectorAll('.counter');
+      if (!counters.length) return;
+
+      const setFinal = (el) => {
+        const target = parseFloat(el.dataset.target);
+        const decimals = parseInt(el.dataset.decimals || '0', 10);
+        el.textContent = target.toFixed(decimals);
+      };
+
+      if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+        counters.forEach(setFinal);
+        return;
+      }
+
+      const animateCounter = (el) => {
+        if (el.dataset.animated === 'true') return;
+        el.dataset.animated = 'true';
+
+        const target = parseFloat(el.dataset.target);
+        const decimals = parseInt(el.dataset.decimals || '0', 10);
+        const duration = 900;
+        const startTime = performance.now();
+
+        const step = (now) => {
+          const progress = Math.min((now - startTime) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          el.textContent = (target * eased).toFixed(decimals);
+          if (progress < 1) {
+            requestAnimationFrame(step);
+          } else {
+            el.textContent = target.toFixed(decimals);
+          }
+        };
+        requestAnimationFrame(step);
+      };
+
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            animateCounter(entry.target);
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.35 });
+
+      counters.forEach(counter => observer.observe(counter));
+    }
+
+    /**
+     * =========================================================================
+     * CUSTOM DESKTOP CURSOR (Smooth Ring + Precision Dot)
+     * =========================================================================
+     */
+    function initCustomCursor(prefersReducedMotion) {
+      const hasFinePointer = window.matchMedia('(any-pointer: fine)').matches;
+      if (!hasFinePointer || prefersReducedMotion) return;
+
+      const dot = document.getElementById('custom-cursor-dot');
+      const ring = document.getElementById('custom-cursor-ring');
+      if (!dot || !ring) return;
+
+      document.body.classList.add('custom-cursor-active');
+
+      let mouseX = -100;
+      let mouseY = -100;
+      let ringX = -100;
+      let ringY = -100;
+      let isVisible = false;
+      let rafId = null;
+
+      const interactiveSelector = 'a, button, input, textarea, select, [role="tab"], .product-card';
+
+      const setVisibility = (visible) => {
+        isVisible = visible;
+        const opacity = visible ? '1' : '0';
+        dot.style.opacity = opacity;
+        ring.style.opacity = opacity;
+      };
+
+      const animateRing = () => {
+        ringX += (mouseX - ringX) * 0.22;
+        ringY += (mouseY - ringY) * 0.22;
+        ring.style.left = ringX + 'px';
+        ring.style.top = ringY + 'px';
+
+        if (Math.abs(mouseX - ringX) > 0.2 || Math.abs(mouseY - ringY) > 0.2) {
+          rafId = requestAnimationFrame(animateRing);
+        } else {
+          ring.style.left = mouseX + 'px';
+          ring.style.top = mouseY + 'px';
+          rafId = null;
+        }
+      };
+
+      document.addEventListener('mousemove', (e) => {
+        mouseX = e.clientX;
+        mouseY = e.clientY;
+        dot.style.left = mouseX + 'px';
+        dot.style.top = mouseY + 'px';
+
+        if (e.target && e.target.tagName === 'IFRAME') {
+          setVisibility(false);
+          return;
+        }
+
+        if (!isVisible) {
+          ringX = mouseX;
+          ringY = mouseY;
+          setVisibility(true);
+        }
+
+        const isInteractive = Boolean(e.target && e.target.closest(interactiveSelector));
+        dot.classList.toggle('is-hover', isInteractive);
+        ring.classList.toggle('is-hover', isInteractive);
+
+        if (!rafId) {
+          rafId = requestAnimationFrame(animateRing);
+        }
+      }, { passive: true });
+
+      document.addEventListener('mousedown', () => {
+        dot.classList.add('is-active');
+        ring.classList.add('is-active');
+      });
+
+      document.addEventListener('mouseup', () => {
+        dot.classList.remove('is-active');
+        ring.classList.remove('is-active');
+      });
+
+      document.addEventListener('mouseleave', () => setVisibility(false));
+      window.addEventListener('blur', () => setVisibility(false));
+    }
+  </script>
+</body>
+</html>
