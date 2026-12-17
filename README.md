@@ -13,7 +13,7 @@ A modern, responsive single-page website for **Vidh Enterprises** (Ahmedabad, Gu
 - **Leadership & Sales Desk:** P Harikishan (CEO) &bull; Krishna Sharma (Primary Contact)
 - **GSTIN:** `24GPGPP9725E1ZL`
 - **HSN Codes:** `5202`, `63109020`
-- **Phone:** `+91 80478 22032` (Ext. `4276`)
+- **Phone / WhatsApp:** `+91 878 084 7785`
 - **Business Hours:** Mon–Sat, `10:00 AM – 6:00 PM` (Sunday Closed)
 - **Address:** A/50/1, First Floor, Ratan Park, Ram Nagar Road, Nikol Gam Road, Ahmedabad, Gujarat, India
 
@@ -50,7 +50,7 @@ A modern, responsive single-page website for **Vidh Enterprises** (Ahmedabad, Gu
   - **Download Catalog (PDF)** triggers a dedicated `@media print` rate sheet (`#print-catalog-sheet`) with company GSTIN/HSN details and all 12 SKUs.
   - **Download Quote (.txt)** exports a formatted text summary of the customer's inquiry, selected products, GSTIN, and contact details.
 - **Direct Email + Auto-Reply via EmailJS:** Sends the full inquiry to Vidh Enterprises and triggers an automatic confirmation email back to the customer, with loading spinner, in-page confirmation state, and Gmail Web Compose / `mailto:` fallbacks.
-- **Structured WhatsApp Integration:** Floating WhatsApp button, Direct Sales Desk WhatsApp button, and Form **Send via WhatsApp** button share a formatted inquiry message to `https://wa.me/918047822032`.
+- **Structured WhatsApp Integration:** Floating WhatsApp button, Direct Sales Desk WhatsApp button, and Form **Send via WhatsApp** button share a formatted inquiry message to `https://wa.me/918780847785`.
 - **Exact Ahmedabad Office Map:** Responsive Google Map `<iframe>` centered on **Ratan Park, Ram Nagar Road, Nikol Gam Road, Ahmedabad, Gujarat** with a **Get Directions** link.
 - **Accessibility & UX:** Custom desktop pointer-fine cursor, AOS scroll animations, animated counters, in-page toast notifications (no `alert()`), and full `prefers-reduced-motion` support.
 
@@ -66,9 +66,9 @@ Verify the client's receiving Gmail and WhatsApp number in `index.html`:
 ```js
 const CONTACT_CONFIG = {
   gmail: 'vidhenterprises21@gmail.com',
-  whatsappNumber: '918047822032',
-  displayPhone: '+91 80478 22032 (Ext. 4276)',
-  rawPhone: '+91 80478 22032'
+  whatsappNumber: '918780847785',
+  displayPhone: '+91 878 084 7785',
+  rawPhone: '+91 878 084 7785'
 };
 ```
 

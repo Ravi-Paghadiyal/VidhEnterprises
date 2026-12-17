@@ -150,7 +150,7 @@ module.exports = async function handler(req, res) {
     productsText,
     '',
     'For urgent requirements, call or WhatsApp us directly:',
-    '• Phone: +91 80478 22032 (Ext. 4276)',
+    '• Phone / WhatsApp: +91 878 084 7785',
     '• Hours: Mon–Sat, 10:00 AM – 6:00 PM (Sunday Closed)',
     '• GSTIN: 24GPGPP9725E1ZL | HSN: 5202, 63109020',
     '• Address: A/50/1, First Floor, Ratan Park, Ram Nagar Road, Nikol Gam Road, Ahmedabad, Gujarat, India',
@@ -174,7 +174,7 @@ module.exports = async function handler(req, res) {
         </div>
         <p style="margin-bottom:6px;font-weight:700;color:#0f172a;">Need an immediate quote?</p>
         <p style="margin:0;color:#475569;font-size:13px;">
-          Phone / WhatsApp: <strong>+91 80478 22032 (Ext. 4276)</strong><br/>
+          Phone / WhatsApp: <strong>+91 878 084 7785</strong><br/>
           Hours: Mon–Sat, 10:00 AM – 6:00 PM (Sunday Closed)<br/>
           GSTIN: <strong>24GPGPP9725E1ZL</strong> &bull; HSN: 5202, 63109020<br/>
           Address: A/50/1, First Floor, Ratan Park, Ram Nagar Road, Nikol Gam Road, Ahmedabad, Gujarat, India
